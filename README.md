@@ -12,6 +12,12 @@ But what if GitHub could create a full stack application for your job role based
 written in natural language.
 In this exercise, we will prompt GitHub Copilot agent mode to create us a complete application.
 
+### Documentation Languages
+
+This workshop is available in multiple languages:
+- **English**: Follow the main workshop instructions below
+- **中文 (Chinese)**: Read the application story in Chinese at [`docs/octofit_story.zh.md`](docs/octofit_story.zh.md)
+
 - **Who is this for**: Intermediate developers familiar with GitHub Copilot, basic GitHub, and basic web development
 - **What you'll learn**: We'll introduce GitHub Copilot agent mode and how to use it for application development.
 - **What you'll build**: You'll use GitHub Copilot agent mode to create a fitness application as the gym teacher of a high school.
